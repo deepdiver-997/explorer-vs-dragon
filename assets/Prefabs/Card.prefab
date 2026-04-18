@@ -1,0 +1,12 @@
+{
+  "__type__": "cc.Prefab",
+  "_name": "Card",
+  "_objFlags": 0,
+  "_native": "",
+  "data": {
+    "__id__": 1
+  },
+  "optimizationPolicy": 0,
+  "asyncLoadAssets": false,
+  "isScene": false
+}
